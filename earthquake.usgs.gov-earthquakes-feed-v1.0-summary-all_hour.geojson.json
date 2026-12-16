@@ -1,181 +1,101 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797300960000,
+    "generated": 1797388123000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 4
+    "count": 2
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.56,
-        "place": "35 km SE of Mina, Nevada",
-        "time": 1797300540145,
-        "updated": 1797300697815,
+        "mag": 2.9,
+        "place": "119 km SE of Chignik, Alaska",
+        "time": 1797387870949,
+        "updated": 1797388035361,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928212",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928212.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuulpz",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yuulpz.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 37,
-        "net": "nn",
-        "code": "00928212",
-        "ids": ",nn00928212,",
-        "sources": ",nn,",
-        "types": ",origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.551,
-        "rms": 0.3446,
-        "gap": 89,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 35 km SE of Mina, Nevada"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.8112,
-          38.1718,
-          3.6705
-        ]
-      },
-      "id": "nn00928212"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.3,
-        "place": "90 km NNW of Aleneva, Alaska",
-        "time": 1797299385294,
-        "updated": 1797300406040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysxgzx",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ysxgzx.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 168,
+        "sig": 129,
         "net": "ak",
-        "code": "a2026ysxgzx",
-        "ids": ",us7000u691,aka2026ysxgzx,",
-        "sources": ",us,ak,",
+        "code": "a2026yuulpz",
+        "ids": ",aka2026yuulpz,",
+        "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 155,
-        "dmin": 0.1,
-        "rms": 1,
-        "gap": 46,
+        "nst": 15,
+        "dmin": 0.8,
+        "rms": 0.7,
+        "gap": 219,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 3.3 - 90 km NNW of Aleneva, Alaska"
+        "title": "M 2.9 - 119 km SE of Chignik, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.57,
-          58.795,
-          82.6
+          -156.991,
+          55.568,
+          8.9
         ]
       },
-      "id": "aka2026ysxgzx"
+      "id": "aka2026yuulpz"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.61,
-        "place": "5 km NNW of The Geysers, CA",
-        "time": 1797299074900,
-        "updated": 1797299172012,
+        "mag": 0.62,
+        "place": "10 km NNW of Parkfield, CA",
+        "time": 1797385787200,
+        "updated": 1797385883987,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478376",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478376.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478856",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478856.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 40,
+        "sig": 6,
         "net": "nc",
-        "code": "75478376",
-        "ids": ",nc75478376,",
+        "code": "75478856",
+        "ids": ",nc75478856,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.005529,
-        "rms": 0.03,
-        "gap": 58,
+        "nst": 8,
+        "dmin": 0.04198,
+        "rms": 0.05,
+        "gap": 222,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.6 - 5 km NNW of The Geysers, CA"
+        "title": "M 0.6 - 10 km NNW of Parkfield, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.787666320801,
-          38.8141670227051,
-          1.44000005722046
+          -120.462997436523,
+          35.988166809082,
+          7.07000017166138
         ]
       },
-      "id": "nc75478376"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.04,
-        "place": "18 km W of Volcano, Hawaii",
-        "time": 1797298509300,
-        "updated": 1797298713120,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084837",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75084837.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 64,
-        "net": "hv",
-        "code": "75084837",
-        "ids": ",hv75084837,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 34,
-        "dmin": 0.06736,
-        "rms": 0.129999995,
-        "gap": 37,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.0 - 18 km W of Volcano, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.406829833984,
-          19.4200000762939,
-          4.82999992370605
-        ]
-      },
-      "id": "hv75084837"
+      "id": "nc75478856"
     }
   ],
   "bbox": [
-    -155.40682983398,
-    19.420000076294,
-    1.4400000572205,
-    -117.8112,
-    58.795,
-    82.6
+    -156.991,
+    35.988166809082,
+    7.0700001716614,
+    -120.46299743652,
+    55.568,
+    8.9
   ]
 }
